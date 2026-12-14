@@ -24,8 +24,10 @@ Selected open-source projects and initiatives:
 - **[EclipseLink](https://github.com/eclipse-ee4j/eclipselink)** – Project Lead and Jakarta Persistence implementation.
 - **[Jakarta Persistence](https://github.com/jakartaee/persistence)** – Specification Lead.
 - **[Eclipse JAXB](https://github.com/eclipse-ee4j/jaxb-ri)** – Java and Jakarta XML Binding implementation.
+- **[Jakarta XML Binding](https://github.com/jakartaee/xml-binding)** – Specification Lead.
 - **[Metro](https://github.com/eclipse-ee4j/metro-jax-ws)** – JAX-WS reference implementation.
 - **[Eclipse Angus](https://github.com/eclipse-ee4j/angus-mail)** – Jakarta Mail implementation.
+- **[Jakarta Mail](https://github.com/jakartaee/mail)** – Specification Lead.
 - **[Eclipse Parsson](https://github.com/eclipse-ee4j/parsson)** – Jakarta JSON Processing implementation.
 
 I also contribute to other projects across the Jakarta EE and Java ecosystems.
