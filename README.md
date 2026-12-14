@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Lukas 👋
 
-<!--
-**lukasj/lukasj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Platform Engineer · Open-Source Technical Leader · Jakarta EE Contributor**
 
-Here are some ideas to get you started:
+I've been building enterprise Java platforms and open-source software for 20+ years — from Sun Microsystems and Red Hat to Oracle and the Eclipse Foundation ecosystem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working at the intersection of **Java platform engineering, API design, open-source development and distributed systems**. My work spans specifications, compatible implementations, application runtimes and the infrastructure that makes enterprise Java work.
+
+### Areas I care about
+- Java SE, Jakarta EE & enterprise Java evolution
+- API design, specifications & compatibility
+- Open-source project leadership
+- Application runtimes, classloading & modularity
+- Distributed systems and platform engineering
+
+### Open source
+Project and specification leadership, and contributions across projects including **EclipseLink, Jakarta Persistence, JAXB, Jakarta XML Binding, Metro and Angus**.
+
+Always interested in interesting engineering challenges and collaboration across the Java ecosystem.
