@@ -1,6 +1,6 @@
-# Hi, I'm Lukas Jungmann 👋
+# Engineering the Java Ecosystem
 
-**Principal Software Engineer · Java Platform & Open-Source Technical Leader**
+**Lukas Jungmann · Principal Software Engineer · Open-Source Project & Specification Lead**
 
 I've spent 20+ years shaping and building enterprise Java technologies, working across Sun Microsystems, Red Hat and Oracle.
 
