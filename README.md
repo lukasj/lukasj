@@ -2,7 +2,7 @@
 
 **Principal Software Engineer · Java Platform & Open-Source Technical Leader**
 
-I've been building enterprise Java platforms and open-source software for 20+ years, working across Sun Microsystems, Red Hat and Oracle.
+I've spent 20+ years shaping and building enterprise Java technologies, working across Sun Microsystems, Red Hat and Oracle.
 
 I specialize in the engineering behind enterprise Java: designing APIs and specifications, building reference implementations, evolving application runtimes and ensuring compatibility across complex technology ecosystems.
 
@@ -40,7 +40,7 @@ I offer independent engineering support to organizations building on or relying 
 
 Areas where I can help:
 
-- **Security Maintenance & Releases** – on-demand vulnerability assessment, security fixes, patch backports and release preparation for open-source Java projects.
+- **Security Maintenance & Releases** – on-demand vulnerability assessment, security fixes, patch backports, maintenance of older release branches and release engineering for open-source Java projects.
 - **Troubleshooting & Debugging** – investigating complex issues in enterprise Java applications and runtimes.
 - **Architecture & Technical Consulting** – Java platform, Jakarta EE, persistence, APIs and distributed systems.
 - **Open-Source Support** – EclipseLink, Jakarta Persistence, JAXB, Metro and related projects.
@@ -53,9 +53,7 @@ Whether you need help addressing a security vulnerability, preparing a maintenan
 
 Interested in supporting my open-source work or exploring ways to collaborate?
 
-Whether you're looking to support ongoing maintenance, sponsor future development or discuss a potential engineering engagement, I'd be happy to hear from you.
-
-Get in touch to discuss how we can work together.
+Whether through sponsorship, funding ongoing maintenance or engaging me for a specific engineering challenge, I'd be happy to discuss how we can work together.
 
 ### 📫 Get in Touch
 
@@ -63,4 +61,4 @@ Get in touch to discuss how we can work together.
 - **LinkedIn:** [linkedin.com/in/lukasjungmann](https://linkedin.com/in/lukasjungmann)
 - **Email:** [ljungmann.dev@gmail.com](mailto:ljungmann.dev@gmail.com)
 
-Always interested in interesting engineering challenges, open-source collaboration and opportunities to make enterprise Java better.
+Always open to challenging engineering problems, open-source collaboration and opportunities to make enterprise Java better.
